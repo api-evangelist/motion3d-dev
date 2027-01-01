@@ -64,5 +64,116 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Motion3D MCP Server is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://motion3d.dev/
+Motion3D provides an AI-powered 3D website builder with over 120 live 3D templates, video skills, and a free credit tier. Users can create 60fps Three.js sites, generate WebCodecs videos, and integrate AI tools for rapid development, targeting designers, developers, and marketers seeking immersive web experiences.
+
+**Areas:** Company · AI · 3D · WebBuilder · Templates
+
+## Motion3D MCP Server on APIs.io
+
+Everything profiled for Motion3D MCP Server is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/motion3d-dev/](https://apis.io/providers/motion3d-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Motion3D API](https://apis.io/apis/motion3d-dev/motion3d-api/) — API for Motion3D platform, documented at https://motion3d.dev/
+- [Motion3D MCP Server API](https://apis.io/apis/motion3d-dev/motion3d-dev-api/) — Motion3D MCP Server API as documented publicly. Contract generated from the documentation by API Evangelist (2027-01-01); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Motion3D MCP Server API Rules](https://apis.io/rules/motion3d-dev/motion3d-dev-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Motion3D MCP Server Domain Security](https://apis.io/security/motion3d-dev/motion3d-dev-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Motion3D MCP Server Plans Pricing](https://apis.io/plans/motion3d-dev/motion3d-dev-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://motion3d.dev/)
+- [Pricing](https://motion3d.dev/plans/)
+- [Terms of service](https://motion3d.dev/terms/)
+- [Privacy policy](https://motion3d.dev/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 37.6** — thin · rubric 0.46.3 · scored 2027-01-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 40.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 6.3 |
+| Access clarity | 48.5 |
+
+**Agent readiness 35.1** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 18.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/motion3d-dev/](https://apis.io/providers/motion3d-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Motion3D MCP Server: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/motion3d-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
